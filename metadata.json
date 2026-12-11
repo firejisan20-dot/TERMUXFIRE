@@ -1,0 +1,8 @@
+{
+  "name": "Termux Mod Forge",
+  "description": "Step-by-step interactive guide, live previewer, and Android Apktool command and patch builder for customizing Termux Ultimate APKs with a black and red theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
