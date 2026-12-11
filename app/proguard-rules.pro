@@ -1,0 +1,4 @@
+-keepattributes *Annotation*
+-keepclassmembers class com.termux.ultimate.ai.** { *; }
+-keep class com.termux.** { *; }
+-dontwarn okhttp3.**
